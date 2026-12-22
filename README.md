@@ -2,7 +2,7 @@
 
 **Marketing & Digital Transformation Leader | AI & Automation Builder**
 
-I build, rebuild and scale marketing operations. My career began in 1997, when I developed the official FIS World Cup website, and has spanned international business development, entrepreneurship, agency strategy, and hands-on digital marketing.
+I build, rebuild and scale marketing operations. My career began in 1997, when I developed SkiWorldCupNews.com working with ski-racing journalist Patrick Lang, and has spanned international business development, entrepreneurship, agency strategy, and hands-on digital marketing.
 
 My specialty is connecting strategy to execution: diagnose a business problem, design the right system, build it, measure the results, and develop the people and processes that make it sustainable.
 
