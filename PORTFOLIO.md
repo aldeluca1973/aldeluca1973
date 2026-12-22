@@ -2,7 +2,7 @@
 
 **Marketing & Digital Transformation Leader | AI & Automation Builder**
 
-I design marketing and business systems around a concrete problem, build the initial solution, test it, and develop processes that make it sustainable. My career began in digital in 1997 with SkiWorldCupNews.com, working with ski-racing journalist Patrick Lang, and has included agency leadership, international market development, entrepreneurship, DTC e-commerce, and luxury brand transformation.
+I design marketing and business systems around a concrete problem, build the initial solution, test it, and develop processes that make it sustainable. My career began in digital in 1997 with [SkiWorldCupNews.com](https://web.archive.org/web/19981206154803/http://www.skiworldcupnews.com/), the official website of the FIS World Cups at the time, working with ski-racing journalist Patrick Lang, and has included agency leadership, international market development, entrepreneurship, DTC e-commerce, and luxury brand transformation.
 
 This portfolio shows the practical application of AI and automation to business problems. I use AI-assisted development alongside hands-on product design, workflow engineering, testing and iteration. The projects below have different levels of maturity; a prototype, a completed feature, a packaged build, and a commercially validated product are not interchangeable.
 
