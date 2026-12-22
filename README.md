@@ -17,6 +17,10 @@ Most recently, I served as Head of Marketing & Digital Transformation at an Ital
 
 ## Selected technology projects
 
+[**Explore my current applied AI and marketing technology portfolio →**](PORTFOLIO.md)
+
+The current portfolio supersedes the archived 2025 AI portfolio and distinguishes prototypes, internal tools and released products.
+
 | Project | What it does | Status |
 |---|---|---|
 | Carism content automation | Researches emerging topics and turns them into brand-aligned marketing content. | Earlier workflow used internally at Carism USA; evolving into Pulse. |
